@@ -43,7 +43,6 @@ Follow these steps to run Resumetric on your local machine.
 # Clone the repository (if applicable)
 git clone https://github.com/devkamanish/AI-Resume-Analyzer.git
 cd ai-resume-analyzer
-
 # Install dependencies
 npm install
 ```
@@ -69,26 +68,9 @@ Resumetric is configured as a Single Page Application (SPA) and is incredibly ea
 
 *The included `vercel.json` ensures that deep-linking (e.g., `/resume/:id`) works perfectly by routing all traffic to `index.html`.*
 
-## 📁 Project Structure
-
-\`\`\`text
-├── app/
-│   ├── components/      # Reusable UI components (Navbar, ScoreGauge, etc.)
-│   ├── lib/             # Utilities (Puter wrapper, PDF to Image converter)
-│   ├── routes/          # Application pages (Home, Upload, Resume Review, Auth)
-│   ├── root.tsx         # Main application shell and layout
-│   ├── routes.ts        # Route configuration
-│   └── app.css          # Global Tailwind styles and variables
-├── constants/           # AI Prompts and structural constants
-├── public/              # Static assets (Images, Icons, PDF.js worker)
-├── vercel.json          # Vercel deployment configuration
-└── vite.config.ts       # Vite and React Router configuration
-\`\`\`
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📄 License
-
 This project is licensed under the MIT License.
